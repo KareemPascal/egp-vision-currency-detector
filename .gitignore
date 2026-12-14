@@ -1,0 +1,9 @@
+datasets/
+runs/
+samples/*
+!samples/README.md
+*_pred.jpg
+yolov8n.pt
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
