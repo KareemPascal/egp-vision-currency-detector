@@ -1,4 +1,4 @@
-# Egyptian Banknote & Coin Detection (YOLOv8)
+# EGP Vision: Egyptian Banknote & Coin Detector (YOLOv8)
 
 A YOLOv8n detector that finds and classifies Egyptian pound notes and coins in
 photos. It handles several notes per image, overlapping notes, rotation,
