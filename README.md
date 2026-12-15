@@ -109,5 +109,5 @@ assets/                  figures used in this README
 
 ## Licence
 
-Code and weights © Kareem Zakaria, All Rights Reserved (see [LICENSE](LICENSE)).
+Code and weights © Kareem Pascal, All Rights Reserved (see [LICENSE](LICENSE)).
 The dataset is public domain on Roboflow.
